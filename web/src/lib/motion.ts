@@ -35,6 +35,8 @@ export const EMAIL = "me@maciejwlodarski.com"
 export const LINKS = {
   github: "https://github.com/MaciejWlodarski",
   x: "https://x.com/ZireaelGG",
+  /** leave empty to hide the LinkedIn link */
+  linkedin: "",
   burrow: "https://github.com/MaciejWlodarski/burrow",
   gwar: "https://github.com/MaciejWlodarski/gwar",
   mcpm: "https://github.com/MaciejWlodarski/mcpm",

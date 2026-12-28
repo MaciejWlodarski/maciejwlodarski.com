@@ -325,96 +325,6 @@
   },
   {
     "file": "src/components/site/sections.tsx",
-    "line": 67,
-    "key": "projects.chain.67.36",
-    "original": "Zdjęcie lub model",
-    "pl": "Zdjęcie lub model",
-    "en": "Photo or model",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 67,
-    "key": "projects.chain.owner.67",
-    "original": "Lumina",
-    "pl": "Lumina",
-    "en": "Lumina",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 68,
-    "key": "projects.chain.68.37",
-    "original": "Chmura punktów",
-    "pl": "Chmura punktów",
-    "en": "Point cloud",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 68,
-    "key": "projects.chain.owner.68",
-    "original": "Lumina",
-    "pl": "Lumina",
-    "en": "Lumina",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 69,
-    "key": "projects.chain.69.38",
-    "original": "Układ w bryle",
-    "pl": "Układ w bryle",
-    "en": "Layout in a solid",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 69,
-    "key": "projects.chain.owner.69",
-    "original": "Lumina",
-    "pl": "Lumina",
-    "en": "Lumina",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 70,
-    "key": "projects.chain.70.39",
-    "original": "Podgląd 3D w sklepie",
-    "pl": "Podgląd 3D w sklepie",
-    "en": "3D preview in the shop",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 70,
-    "key": "projects.chain.owner.70",
-    "original": "STUDIO 3D",
-    "pl": "STUDIO 3D",
-    "en": "STUDIO 3D",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 71,
-    "key": "projects.chain.71.40",
-    "original": "Zamówienie w systemie sklepu",
-    "pl": "Zamówienie w systemie sklepu",
-    "en": "Order in the shop system",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 71,
-    "key": "projects.chain.71.41",
-    "original": "sklep",
-    "pl": "sklep",
-    "en": "shop",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
     "line": 98,
     "key": "gwar.diagram",
     "original": "Schemat: twój serwer w Rust połączony z przeglądarką, aplikacją desktop i klientem TeamSpeak.",
@@ -483,51 +393,6 @@
     "original": "Własne aplikacje i praca dla STUDIO 3D. Część kodu jest publiczna na GitHubie.",
     "pl": "Własne aplikacje i praca dla STUDIO 3D. Część kodu jest publiczna na GitHubie.",
     "en": "My own apps and work for STUDIO 3D. Some of the code is public on GitHub.",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 149,
-    "key": "sections.text.149",
-    "original": "Od zdjęcia do gotowego produktu",
-    "pl": "Od zdjęcia do gotowego produktu",
-    "en": "From photo to finished product",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 151,
-    "key": "sections.text.151",
-    "original": "STUDIO 3D i Lumina",
-    "pl": "STUDIO 3D i Lumina",
-    "en": "STUDIO 3D and Lumina",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 153,
-    "key": "projects.studio.description",
-    "original": "Sklep z personalizacją dla STUDIO 3D: klient wgrywa zdjęcie, od razu widzi podgląd 3D swojego produktu, a zamówienie trafia do systemu sklepu bez przepisywania. Pod spodem pracuje Lumina, która zamienia zdjęcie albo model w punkty, układa je w bryle i przygotowuje plik do produkcji.",
-    "pl": "Sklep z personalizacją dla STUDIO 3D: klient wgrywa zdjęcie, od razu widzi podgląd 3D swojego produktu, a zamówienie trafia do systemu sklepu bez przepisywania. Pod spodem pracuje Lumina, która zamienia zdjęcie albo model w punkty, układa je w bryle i przygotowuje plik do produkcji.",
-    "en": "A customization shop for STUDIO 3D: the customer uploads a photo, sees a 3D preview immediately, and the order reaches the shop system without manual re-entry. Behind it, Lumina turns a photo or model into points, arranges them in a solid and prepares a production file.",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 156,
-    "key": "sections.text.156",
-    "original": "Droga od zdjęcia do zamówienia",
-    "pl": "Droga od zdjęcia do zamówienia",
-    "en": "From photo to order",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/sections.tsx",
-    "line": 167,
-    "key": "sections.text.167",
-    "original": "Zobacz zasadę w demo 3D",
-    "pl": "Zobacz zasadę w demo 3D",
-    "en": "See how it works in the 3D demo",
     "note": ""
   },
   {
@@ -1158,24 +1023,6 @@
     "original": "Napis",
     "pl": "Napis",
     "en": "Text",
-    "note": ""
-  },
-  {
-    "file": "src/components/site/crystal-scene.tsx",
-    "line": 265,
-    "key": "demo.text.265.129",
-    "original": "Ilustracja zasady, nad którą pracuję w Luminie, a nie ekran programu. Przeciągnij obiekt, żeby go obrócić.",
-    "pl": "To ilustracja zasady, nad którą pracuję w Luminie. Nie przedstawia ekranu programu. Przeciągnij obiekt, żeby go obrócić.",
-    "en": "This illustrates a principle I’m working on in Lumina; it isn’t a screen from the app. Drag the object to rotate it.",
-    "note": "Wyraźne rozróżnienie ilustracji i ekranu programu, bez konstrukcji kontrastowej."
-  },
-  {
-    "file": "src/components/site/crystal-scene.tsx",
-    "line": 268,
-    "key": "demo.text.268.130",
-    "original": "Lumina to moja aplikacja desktopowa i CLI. Zamienia zdjęcia i modele w chmury punktów, pozwala ułożyć scenę w bryle i wyeksportować plik do grawera. Kod jest prywatny.",
-    "pl": "Lumina to moja aplikacja desktopowa i CLI. Zamienia zdjęcia i modele w chmury punktów, pozwala ułożyć scenę w bryle i wyeksportować plik do grawera. Kod jest prywatny.",
-    "en": "Lumina is my desktop and CLI app. It turns photos and models into point clouds, lets you arrange a scene in a solid and export a file for an engraver. The code is private.",
     "note": ""
   },
   {

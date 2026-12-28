@@ -4,7 +4,7 @@ import { Contact } from "@/components/site/contact"
 import { CrystalScene } from "@/components/site/crystal-scene"
 import { DataLab } from "@/components/site/data-lab"
 import { Hero } from "@/components/site/hero"
-import { About, Projects, Services } from "@/components/site/sections"
+import { About, Projects, Services, Studio } from "@/components/site/sections"
 import { SiteHeader } from "@/components/site/site-header"
 import { useReveal } from "@/hooks/use-scene"
 import { HOME, LANGS, LangProvider, type Lang } from "@/lib/i18n"
@@ -13,14 +13,14 @@ export const SITE = "https://maciejwlodarski.com"
 
 export const META: Record<Lang, { title: string; description: string; locale: string; imageAlt: string }> = {
   pl: {
-    title: "Maciej Włodarski: aplikacje i narzędzia",
-    description: "Aplikacje, narzędzia i integracje. Tworzę rozwiązania webowe i desktopowe, automatyzacje z AI oraz interaktywne wizualizacje danych.",
+    title: "Maciej Włodarski, Head of Technology w STUDIO 3D",
+    description: "Odpowiadam za technologię w STUDIO 3D: sprzedaż, zamówienia i przygotowanie produkcji. Po godzinach robię własne aplikacje: Burrow i mcpm.",
     locale: "pl_PL",
     imageAlt: "Maciej Włodarski: zamieniam pomysły w aplikacje, narzędzia, integracje i automatyzacje.",
   },
   en: {
-    title: "Maciej Włodarski: apps and tools",
-    description: "Apps, tools and integrations. I build web and desktop software, AI-powered automations and interactive data visualisations.",
+    title: "Maciej Włodarski, Head of Technology at STUDIO 3D",
+    description: "I’m responsible for technology at STUDIO 3D: sales, orders and production prep. In my spare time I build my own apps: Burrow and mcpm.",
     locale: "en_US",
     imageAlt: "Maciej Włodarski: I turn ideas into apps, tools, integrations and automations.",
   },
@@ -65,6 +65,7 @@ export function Page({ lang }: { lang: Lang }) {
       <main id="tresc">
         <Hero />
         <CrystalScene />
+        <Studio />
         <Services />
         <DataLab />
         <BurrowScene />

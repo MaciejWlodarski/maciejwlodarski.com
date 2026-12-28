@@ -22,10 +22,11 @@ function groups(lang: Lang): [string, Cmd[]][] {
         "Go to",
         [
           { label: "3D demo: from model to crystal", hint: "section", icon: MoveRightIcon, run: go("demo-3d") },
-          { label: "What I can do", hint: "section", icon: MoveRightIcon, run: go("co-robie") },
+          { label: "Technology at STUDIO 3D", hint: "section", icon: MoveRightIcon, run: go("studio-3d") },
+          { label: "What I do", hint: "section", icon: MoveRightIcon, run: go("co-robie") },
           { label: "Data: comparison", hint: "section", icon: MoveRightIcon, run: go("dane") },
           { label: "Burrow", hint: "project", icon: MoveRightIcon, run: go("burrow") },
-          { label: "More projects: STUDIO 3D, Lumina, Gwar, mcpm", hint: "section", icon: MoveRightIcon, run: go("projekty") },
+          { label: "More of my projects: mcpm, Gwar", hint: "section", icon: MoveRightIcon, run: go("projekty") },
           { label: "About and music", hint: "section", icon: MoveRightIcon, run: go("o-mnie") },
           { label: "Contact", hint: "section", icon: MoveRightIcon, run: go("kontakt") },
         ],
@@ -57,6 +58,7 @@ function groups(lang: Lang): [string, Cmd[]][] {
         "Links",
         [
           { label: "GitHub", hint: "MaciejWlodarski", icon: ExternalLinkIcon, run: open(LINKS.github) },
+          ...(LINKS.linkedin ? [{ label: "LinkedIn", hint: "profile", icon: ExternalLinkIcon, run: open(LINKS.linkedin) }] : []),
           { label: "X", hint: "profile", icon: ExternalLinkIcon, run: open(LINKS.x) },
           { label: "Burrow on GitHub", hint: "code", icon: ExternalLinkIcon, run: open(LINKS.burrow) },
           { label: "Gwar on GitHub", hint: "code", icon: ExternalLinkIcon, run: open(LINKS.gwar) },
@@ -70,10 +72,11 @@ function groups(lang: Lang): [string, Cmd[]][] {
       "Przejdź",
       [
         { label: "Demo 3D: od modelu do bryły", hint: "sekcja", icon: MoveRightIcon, run: go("demo-3d") },
-        { label: "Co mogę zrobić", hint: "sekcja", icon: MoveRightIcon, run: go("co-robie") },
+        { label: "Technologia w STUDIO 3D", hint: "sekcja", icon: MoveRightIcon, run: go("studio-3d") },
+        { label: "Czym się zajmuję", hint: "sekcja", icon: MoveRightIcon, run: go("co-robie") },
         { label: "Dane: porównanie", hint: "sekcja", icon: MoveRightIcon, run: go("dane") },
         { label: "Burrow", hint: "projekt", icon: MoveRightIcon, run: go("burrow") },
-        { label: "Więcej projektów: STUDIO 3D, Lumina, Gwar, mcpm", hint: "sekcja", icon: MoveRightIcon, run: go("projekty") },
+        { label: "Więcej własnych projektów: mcpm, Gwar", hint: "sekcja", icon: MoveRightIcon, run: go("projekty") },
         { label: "O mnie i muzyka", hint: "sekcja", icon: MoveRightIcon, run: go("o-mnie") },
         { label: "Kontakt", hint: "sekcja", icon: MoveRightIcon, run: go("kontakt") },
       ],
@@ -105,6 +108,7 @@ function groups(lang: Lang): [string, Cmd[]][] {
       "Linki",
       [
         { label: "GitHub", hint: "MaciejWlodarski", icon: ExternalLinkIcon, run: open(LINKS.github) },
+        ...(LINKS.linkedin ? [{ label: "LinkedIn", hint: "profil", icon: ExternalLinkIcon, run: open(LINKS.linkedin) }] : []),
         { label: "X", hint: "profil", icon: ExternalLinkIcon, run: open(LINKS.x) },
         { label: "Burrow na GitHubie", hint: "kod", icon: ExternalLinkIcon, run: open(LINKS.burrow) },
         { label: "Gwar na GitHubie", hint: "kod", icon: ExternalLinkIcon, run: open(LINKS.gwar) },

@@ -1,3 +1,5 @@
+import { LINKS } from "@/lib/motion"
+
 // Brand marks (Simple Icons paths); lucide no longer ships brand icons.
 type P = { className?: string }
 
@@ -17,16 +19,29 @@ export function XIcon({ className }: P) {
   )
 }
 
-/** Round icon links to GitHub and X, shared by hero and contact. */
-export function SocialLinks({ github, x, className }: { github: string; x: string; className?: string }) {
+export function LinkedInIcon({ className }: P) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden className={className} fill="currentColor">
+      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+    </svg>
+  )
+}
+
+/** Round icon links to profiles, shared by hero and contact. */
+export function SocialLinks({ className }: P) {
   const item =
     "inline-flex size-11 items-center justify-center rounded-full bg-foreground/6 text-foreground transition-colors hover:bg-foreground/12 dark:bg-white/10 dark:hover:bg-white/16"
   return (
     <span className={className ?? "flex gap-2"}>
-      <a href={github} aria-label="GitHub" title="GitHub" className={item}>
+      {LINKS.linkedin && (
+        <a href={LINKS.linkedin} aria-label="LinkedIn" title="LinkedIn" className={item}>
+          <LinkedInIcon className="size-[18px]" />
+        </a>
+      )}
+      <a href={LINKS.github} aria-label="GitHub" title="GitHub" className={item}>
         <GitHubIcon className="size-[18px]" />
       </a>
-      <a href={x} aria-label="X" title="X" className={item}>
+      <a href={LINKS.x} aria-label="X" title="X" className={item}>
         <XIcon className="size-4" />
       </a>
     </span>

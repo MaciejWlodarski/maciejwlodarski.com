@@ -28,8 +28,8 @@ const COPY = {
     stages: ["Model", "Punkty", "Bryła"],
     form: "Forma",
     text: "Napis",
-    note1: "To ilustracja zasady, nad którą pracuję w Luminie, a nie ekran programu. Przeciągnij obiekt, żeby go obrócić.",
-    note2: " to moja aplikacja desktopowa i CLI. Zamienia zdjęcia i modele w chmury punktów, pozwala ułożyć scenę w bryle i wyeksportować plik do grawera. Kod jest prywatny.",
+    note1: "To ilustracja tego, jak model trafia do kryształu, a nie ekran programu. Przeciągnij obiekt, żeby go obrócić.",
+    note2: " to nasz wewnętrzny program w STUDIO 3D. Przygotowuje zdjęcia i modele 3D do grawerowania w krysztale. Kod jest prywatny.",
   },
   en: {
     steps: [
@@ -49,8 +49,8 @@ const COPY = {
     stages: ["Model", "Points", "Crystal"],
     form: "Shape",
     text: "Text",
-    note1: "This illustrates an idea I’m working on in Lumina; it isn’t a screen from the app. Drag the object to rotate it.",
-    note2: " is my desktop and CLI app. It turns photos and models into point clouds, lets you arrange a scene inside a crystal and exports a file for the engraver. The code is private.",
+    note1: "This illustrates how a model ends up inside a crystal; it isn’t a screen from the app. Drag the object to rotate it.",
+    note2: " is our in-house software at STUDIO 3D. It prepares photos and 3D models for engraving in crystal. The code is private.",
   },
 }
 // scroll positions that show each stage at rest

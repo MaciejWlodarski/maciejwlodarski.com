@@ -4,7 +4,7 @@ import { cn } from "cn"
 
 import { buttonVariants } from "@/components/ui/button"
 import { SocialLinks } from "@/components/site/brand-icons"
-import { EMAIL, LINKS } from "@/lib/motion"
+import { EMAIL } from "@/lib/motion"
 import { useSceneMode } from "@/hooks/use-scene"
 import { useCopy } from "@/lib/i18n"
 
@@ -15,8 +15,8 @@ const COPY = {
     lead1: "Zamieniam pomysły w",
     // the first line is about 10.2em long, so it fills the column without wrapping
     size: "text-[min(96px,9.4cqi)]",
-    lead: "Jestem Maciej Włodarski. Piszę aplikacje web, desktop i CLI, łączę systemy i automatyzuję powtarzalną pracę, także z pomocą AI. Od małej poprawki po całe narzędzie.",
-    subject: "Zlecenie",
+    lead: "Jestem Maciej Włodarski, Head of Technology w\u00a0STUDIO\u00a03D. Odpowiadam za systemy do sprzedaży, obsługi zamówień i\u00a0przygotowania produkcji. Po godzinach robię własne aplikacje.",
+    subject: "Kontakt",
     write: "Napisz do mnie",
     demo: "Zobacz demo",
   },
@@ -26,8 +26,8 @@ const COPY = {
     lead1: "I turn ideas into",
     // a shorter line (about 6.9em), so it runs larger than the Polish one
     size: "text-[min(112px,14.4cqi)]",
-    lead: "I’m Maciej Włodarski. I build web, desktop and CLI apps, connect systems and automate repetitive work, including with AI. From a small fix to a complete tool.",
-    subject: "Project inquiry",
+    lead: "I’m Maciej Włodarski, Head of Technology at STUDIO 3D. I’m responsible for the systems behind sales, orders and production. In my spare time I build my own apps.",
+    subject: "Hello",
     write: "Get in touch",
     demo: "See the demo",
   },
@@ -97,7 +97,7 @@ export function Hero() {
               {t.demo} <ArrowDownIcon data-icon="inline-end" />
             </a>
             <span aria-hidden className="mx-1.5 h-6 w-px bg-border max-sm:hidden" />
-            <SocialLinks github={LINKS.github} x={LINKS.x} />
+            <SocialLinks />
           </div>
         </div>
       </div>

@@ -6,7 +6,7 @@ import { cn } from "cn"
 import { Button, buttonVariants } from "@/components/ui/button"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { useCommand } from "@/lib/commands"
-import { EMAIL, LINKS } from "@/lib/motion"
+import { EMAIL } from "@/lib/motion"
 import { useModKey } from "@/components/site/site-header"
 import { SocialLinks } from "@/components/site/brand-icons"
 import { useCopy } from "@/lib/i18n"
@@ -14,11 +14,11 @@ import { useCopy } from "@/lib/i18n"
 const COPY = {
   pl: {
     // six topics fill a 2 × 3 or 3 × 2 grid with no orphan chip
-    topics: ["Mała poprawka", "Nowe narzędzie", "Aplikacja", "Integracja", "Automatyzacja", "Coś innego"],
+    topics: ["Współpraca", "Systemy w firmie", "Integracja", "Automatyzacja", "Agenci AI", "Coś innego"],
     copied: "Skopiowano adres",
     copyFailed: "Nie udało się skopiować. Zaznacz adres ręcznie.",
-    title: "Napisz, co chcesz zrobić.",
-    lead: "Wystarczy kilka zdań. Odpiszę z pytaniami albo od razu z propozycją.",
+    title: "Napisz do mnie.",
+    lead: "Wystarczy kilka zdań: o co chodzi i czego potrzebujesz.",
     topic: "O czym chcesz napisać?",
     send: "Napisz e-mail",
     copyLabel: "Kopiuj adres e-mail",
@@ -26,11 +26,11 @@ const COPY = {
     quick: "Szybkie przejście:",
   },
   en: {
-    topics: ["Small fix", "New tool", "App", "Integration", "Automation", "Something else"],
+    topics: ["Collaboration", "Business systems", "Integration", "Automation", "AI agents", "Something else"],
     copied: "Address copied",
     copyFailed: "Couldn’t copy. Select the address manually.",
-    title: "Tell me what you want to build.",
-    lead: "A few sentences are enough. I’ll reply with questions or straight away with a proposal.",
+    title: "Get in touch.",
+    lead: "A few sentences are enough: what it’s about and what you need.",
     topic: "What is it about?",
     send: "Send an email",
     copyLabel: "Copy email address",
@@ -78,7 +78,7 @@ export function Contact() {
             <p className="mt-5 max-w-[34ch] text-[clamp(19px,1.6vw,22px)] text-muted-foreground">
               {t.lead}
             </p>
-            <SocialLinks github={LINKS.github} x={LINKS.x} className="mt-8 flex gap-2" />
+            <SocialLinks className="mt-8 flex gap-2" />
           </div>
 
           {/* one card: pick a topic, send, or copy the address */}

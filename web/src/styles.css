@@ -247,6 +247,100 @@
   }
 }
 
+/* STUDIO 3D: one order travelling along a line through three stages */
+.flow {
+  --dot: 14px;
+  position: relative;
+  overflow: clip;
+}
+.flow > li::before,
+.flow > li::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 0;
+  border-radius: 99px;
+}
+.flow > li::before {
+  left: 5px;
+  width: 4px;
+  height: 100%;
+  background: color-mix(in srgb, var(--primary) 18%, var(--surface));
+}
+.flow > li:last-child::before {
+  height: calc(100% - 8px);
+}
+.flow > li::after {
+  width: var(--dot);
+  height: var(--dot);
+  background: var(--primary);
+}
+.flow::after {
+  content: "";
+  position: absolute;
+  inset: 8px auto 0 3px;
+  width: 8px;
+  background: radial-gradient(circle at 4px 4px, var(--primary) 4px, transparent 4.5px) no-repeat;
+  opacity: 0;
+}
+@media (min-width: 901px) {
+  .flow > li::before {
+    top: 5px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+  }
+  .flow > li:last-child::before {
+    height: 4px;
+  }
+  .flow > li::after {
+    top: 0;
+  }
+  .flow::after {
+    inset: 3px 0 auto 0;
+    width: 100%;
+    height: 8px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flow::after {
+    animation: flow-y 5s linear infinite;
+  }
+  @media (min-width: 901px) {
+    .flow::after {
+      animation-name: flow-x;
+    }
+  }
+}
+@keyframes flow-x {
+  0% {
+    opacity: 1;
+    transform: none;
+  }
+  85% {
+    opacity: 1;
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+@keyframes flow-y {
+  0% {
+    opacity: 1;
+    transform: none;
+  }
+  85% {
+    opacity: 1;
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
 /* music card: "now playing" bars */
 .eq i {
   display: block;

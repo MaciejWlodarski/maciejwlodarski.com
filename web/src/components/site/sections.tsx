@@ -1,8 +1,7 @@
 import { useEffect, useRef } from "react"
-import { ArrowRightIcon, ArrowUpIcon } from "lucide-react"
+import { ArrowRightIcon } from "lucide-react"
 import { cn } from "cn"
 
-import { buttonVariants } from "@/components/ui/button"
 import { LINKS } from "@/lib/motion"
 import { useSceneMode } from "@/hooks/use-scene"
 import { McpmTerminal } from "@/components/site/mcpm-terminal"
@@ -22,37 +21,29 @@ function SecHead({ id, title, children, className }: { id: string; title: string
 
 const COPY = {
   pl: {
-    doTitle: "Co mogę zrobić",
-    doLead: "Zaczynam od jednej rzeczy, która ma działać: interfejsu, serwera, integracji albo skryptu, czyli tego, czego akurat brakuje.",
+    studioTitle: "Technologia w\u00a0STUDIO\u00a03D",
+    studioLead: "STUDIO 3D robi personalizowane prezenty. Odpowiadam za systemy, przez które przechodzi zamówienie, od pierwszego wyszukiwania do pliku dla grawera.",
+    flow: [
+      ["Sprzedaż", "Klient opisuje prezent własnymi słowami i dostaje pasujące produkty. Sam personalizuje produkt w sklepie i widzi podgląd, zanim zapłaci."],
+      ["Zamówienia", "Zamówienie ze sklepu trafia od razu do obsługi i wysyłki. Nikt nie musi go przepisywać."],
+      ["Produkcja", "Zdjęcie albo model 3D staje się plikiem gotowym do grawerowania w krysztale. Przygotowuje go Lumina, nasz własny program."],
+    ],
+    studioNote: "To systemy wewnętrzne, więc ich kodu nie publikuję.",
+    doTitle: "Czym się zajmuję",
+    doLead: "Decyduję, co kupić, a co zbudować. Potem projektuję to, wdrażam i utrzymuję.",
     areas: [
       ["Aplikacje web", "Panele, sklepy i narzędzia w przeglądarce, razem z serwerem.", "STUDIO 3D, Gwar"],
       ["Desktop i CLI", "Natywnie na macOS albo na kilka systemów. Do tego narzędzia wiersza poleceń.", "Burrow, Lumina, mcpm"],
-      ["Integracje", "Sklep, magazyn, API i arkusze połączone tak, żeby nikt nie przepisywał danych.", "STUDIO 3D"],
+      ["Integracje", "Łączę programy, których firma już używa, żeby nikt nie przepisywał danych ręcznie.", "STUDIO 3D"],
       ["AI i automatyzacje", "Powtarzalna praca na plikach, opisach i zestawieniach. Z modelami AI tam, gdzie mają sens.", ""],
       ["Dane", "Zbieram, czyszczę i pokazuję dane tak, żeby dało się je szybko porównać.", ""],
-      ["3D", "Podgląd w przeglądarce, chmury punktów, pliki gotowe do produkcji.", "Lumina, STUDIO 3D"],
+      ["3D", "Modele, wizualizacje i pliki gotowe do produkcji.", "Lumina"],
     ],
     examples: (ex: string) => ` Przykłady: ${ex}.`,
-    ask: "Może to być jedna poprawka, całe narzędzie albo dłuższa współpraca.",
-    askCta: "Opisz, czego potrzebujesz",
-    projTitle: "Więcej projektów",
-    projLead: "Własne aplikacje i praca dla STUDIO 3D. Część kodu jest publiczna na GitHubie.",
-    stTitle: "Od zdjęcia do gotowego produktu",
-    stBy: "STUDIO 3D i Lumina",
-    stBody:
-      "Sklep z personalizacją dla STUDIO 3D: klient wgrywa zdjęcie, od razu widzi podgląd 3D swojego produktu, a zamówienie trafia do systemu sklepu bez przepisywania. Pod spodem pracuje Lumina, która zamienia zdjęcie albo model w punkty, układa je w bryle i przygotowuje plik do produkcji.",
-    chainLabel: "Droga od zdjęcia do zamówienia",
-    chain: [
-      ["Zdjęcie lub model", "Lumina"],
-      ["Chmura punktów", "Lumina"],
-      ["Układ w bryle", "Lumina"],
-      ["Podgląd 3D w sklepie", "STUDIO 3D"],
-      ["Zamówienie w systemie sklepu", "sklep"],
-    ],
-    stDemo: "Zobacz zasadę w demo 3D",
+    projTitle: "Własne projekty",
+    projLead: "Oprócz Burrowa po godzinach powstały jeszcze te dwa. Kod jest publiczny na GitHubie.",
     gwSub: "Komunikator głosowy na własny serwer. Rust, web, desktop.",
-    gwQuote: "„Zacząłem go, bo TeamSpeak rozwijał się dla mnie za wolno, a Discord nie pozwala postawić własnego serwera.”",
-    gwNote: "Rozwijam zgodność z klientami TeamSpeaka, żeby nie trzeba było od razu zmieniać programu.",
+    gwNote: "Łączy się też z klientami TeamSpeaka, więc nie trzeba od razu zmieniać programu. Prace są na razie wstrzymane.",
     code: "Kod na GitHubie",
     map: {
       label: "Schemat: twój serwer w Rust połączony z przeglądarką, aplikacją desktop i klientem TeamSpeak.",
@@ -69,40 +60,32 @@ const COPY = {
     about1:
       "Najbardziej lubię miejsca, w których jeden system musi dogadać się z drugim: sklep z magazynem, model 3D z plikiem do produkcji, człowiek z arkuszem, który od lat wypełnia ręcznie. Tam zwykle ginie najwięcej czasu.",
     about2:
-      "Piszę aplikacje natywne na macOS i do przeglądarki oraz serwery w Rust, bo technologię dobieram do problemu. Po godzinach analizuję mecze esportowe: najpierw trzeba zrozumieć dane, dopiero potem da się je komuś pokazać. Z projektami jest tak samo, a na końcu ma zostać coś, co działa beze mnie.",
+      "Korzystam z agentów AI: piszą dużą część kodu, a ja decyduję, co ma powstać, i odpowiadam za wynik. Po godzinach analizuję mecze esportowe: najpierw trzeba zrozumieć dane, dopiero potem da się je komuś pokazać. Z projektami jest tak samo, a na końcu ma zostać coś, co działa beze mnie.",
   },
   en: {
-    doTitle: "What I can do",
-    doLead: "I start with one thing that needs to work: an interface, a server, an integration or a script, whatever is missing.",
+    studioTitle: "Technology at STUDIO\u00a03D",
+    studioLead: "STUDIO 3D makes personalised gifts. I’m responsible for the systems an order passes through, from the first search to the engraver’s file.",
+    flow: [
+      ["Sales", "Customers describe a gift in their own words and get matching products. They personalise it in the shop and see a preview before they pay."],
+      ["Orders", "An order goes straight from the shop to handling and shipping. Nobody has to retype it."],
+      ["Production", "A photo or 3D model becomes a file ready for engraving in crystal. It’s prepared in Lumina, our own software."],
+    ],
+    studioNote: "These are internal systems, so their code isn’t public.",
+    doTitle: "What I do",
+    doLead: "I decide what to buy and what to build. Then I design it, ship it and keep it running.",
     areas: [
       ["Web apps", "Dashboards, shops and browser tools, with the server behind them.", "STUDIO 3D, Gwar"],
       ["Desktop and CLI", "Native on macOS or across platforms, plus command-line tools.", "Burrow, Lumina, mcpm"],
-      ["Integrations", "Shops, inventory, APIs and spreadsheets connected so no one has to re-enter data.", "STUDIO 3D"],
+      ["Integrations", "I connect the tools a company already uses, so nobody copies data by hand.", "STUDIO 3D"],
       ["AI and automation", "Repetitive work with files, product descriptions and reports, with AI models where they make sense.", ""],
       ["Data", "I collect, clean and present data so it’s quick to compare.", ""],
-      ["3D", "Browser previews, point clouds and production-ready files.", "Lumina, STUDIO 3D"],
+      ["3D", "Models, visualisations and production-ready files.", "Lumina"],
     ],
     examples: (ex: string) => ` Examples: ${ex}.`,
-    ask: "It can be one fix, a complete tool or a longer collaboration.",
-    askCta: "Tell me what you need",
-    projTitle: "More projects",
-    projLead: "My own apps and work for STUDIO 3D. Some of the code is public on GitHub.",
-    stTitle: "From a photo to a finished product",
-    stBy: "STUDIO 3D and Lumina",
-    stBody:
-      "A personalised-product shop for STUDIO 3D: the customer uploads a photo, sees a 3D preview of their product right away, and the order lands in the shop system with nothing retyped. Underneath runs Lumina, which turns a photo or model into points, arranges them inside a crystal and prepares the production file.",
-    chainLabel: "From photo to order",
-    chain: [
-      ["Photo or model", "Lumina"],
-      ["Point cloud", "Lumina"],
-      ["Arranged in a crystal", "Lumina"],
-      ["3D preview in the shop", "STUDIO 3D"],
-      ["Order in the shop system", "shop"],
-    ],
-    stDemo: "See the idea in the 3D demo",
+    projTitle: "My own projects",
+    projLead: "Besides Burrow, I built these two in my spare time. The code is public on GitHub.",
     gwSub: "Voice chat for your own server. Rust, web, desktop.",
-    gwQuote: "“I started it because TeamSpeak was moving too slowly for me, and Discord won’t let you run your own server.”",
-    gwNote: "I’m working on compatibility with TeamSpeak clients, so people don’t have to switch apps right away.",
+    gwNote: "It also works with TeamSpeak clients, so people don’t have to switch apps right away. Development is paused for now.",
     code: "Code on GitHub",
     map: {
       label: "Diagram: your Rust server connected to a browser, a desktop app and a TeamSpeak client.",
@@ -119,8 +102,36 @@ const COPY = {
     about1:
       "I’m drawn to the places where one system has to get along with another: a shop with its warehouse, a 3D model with a production file, a person with the spreadsheet they’ve been filling in by hand for years. That’s usually where most of the time goes.",
     about2:
-      "I build native macOS apps, browser apps and servers in Rust, because I pick the technology to fit the problem. In my spare time I analyse esports matches: you have to understand the data before you can show it to anyone. Projects work the same way, and what’s left at the end should keep running without me.",
+      "I work with AI agents: they write much of the code, while I decide what gets built and take responsibility for the result. In my spare time I analyse esports matches: you have to understand the data before you can show it to anyone. Projects work the same way, and what’s left at the end should keep running without me.",
   },
+}
+
+/** The company's order path: one line through three stages, sideways on desktop and down on phones. */
+export function Studio() {
+  const t = useCopy(COPY)
+  return (
+    <section id="studio-3d" aria-labelledby="studio-h" className="pt-[clamp(80px,9.5vw,140px)]">
+      <div className="wrap">
+        <div className="rounded-scene bg-surface p-[clamp(26px,4.4vw,64px)]">
+          <div data-reveal className="grid items-end gap-x-14 gap-y-5 min-[901px]:grid-cols-[1.25fr_1fr]">
+            <h2 id="studio-h" className="display text-[clamp(36px,5vw,72px)]">
+              {t.studioTitle}
+            </h2>
+            <p className="max-w-[44ch] text-[clamp(19px,1.6vw,22px)] leading-[1.45]">{t.studioLead}</p>
+          </div>
+          <ol className="flow mt-[clamp(44px,5.5vw,80px)] grid min-[901px]:grid-cols-3">
+            {t.flow.map(([title, body]) => (
+              <li key={title} data-reveal className="relative pb-10 pl-9 last:pb-0 min-[901px]:pt-11 min-[901px]:pr-10 min-[901px]:pb-0 min-[901px]:pl-0">
+                <h3 className="display text-[clamp(26px,2.3vw,34px)] leading-[1.1] tracking-[-0.03em]">{title}</h3>
+                <p className="mt-2.5 max-w-[36ch] text-lg leading-[1.45]">{body}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-[clamp(32px,3.6vw,52px)] text-[15px] text-muted-foreground">{t.studioNote}</p>
+        </div>
+      </div>
+    </section>
+  )
 }
 
 export function Services() {
@@ -141,18 +152,6 @@ export function Services() {
               </p>
             </li>
           ))}
-          <li
-            data-reveal
-            className="mt-2 flex flex-wrap items-center justify-between gap-x-5 gap-y-4 rounded-full bg-foreground py-[22px] pr-[22px] pl-[30px] text-background max-sm:rounded-scene max-sm:p-6 sm:col-span-2"
-          >
-            <p className="text-[19px] font-medium">{t.ask}</p>
-            <a
-              href="#kontakt"
-              className={cn(buttonVariants({ size: "sm" }), "h-[34px] rounded-full bg-background px-[15px] text-foreground hover:bg-background/85")}
-            >
-              {t.askCta}
-            </a>
-          </li>
         </ul>
       </div>
     </section>
@@ -185,7 +184,7 @@ function GwarMap() {
       viewBox="0 0 420 230"
       role="img"
       aria-label={t.label}
-      className="-mx-2 mt-[22px] [&_text]:fill-foreground [&_text]:text-[13px]"
+      className="-mx-2 [&_text]:fill-foreground [&_text]:text-[13px]"
     >
       <g className="fill-none stroke-white/18 [stroke-width:1.5]">
         <path id="w1" d="M210 120 C150 120 120 48 70 48" />
@@ -234,47 +233,6 @@ export function Projects() {
           {t.projLead}
         </SecHead>
         <div className="mt-14 grid grid-cols-12 gap-4">
-          <article data-reveal aria-labelledby="st-h" className={cn(tile, "col-span-12 bg-surface min-[901px]:col-span-7")}>
-            <h3 id="st-h" className={tileTitle}>
-              {t.stTitle}
-            </h3>
-            <p className="mt-1.5 text-[17px] text-muted-foreground">{t.stBy}</p>
-            <p className="mt-4 max-w-[52ch] text-[17px]">
-              {t.stBody}
-            </p>
-            <ol aria-label={t.chainLabel} className="mt-[30px] grid gap-2">
-              {t.chain.map(([step, who]) => (
-                <li key={step} className="flex items-center gap-3.5 rounded-[14px] bg-background px-4 py-3 text-base font-medium">
-                  <span aria-hidden className="size-2.5 flex-none rounded-full bg-primary shadow-[0_0_0_4px_rgb(10_102_216/0.18)]" />
-                  {step}
-                  <small className="ml-auto text-[13px] font-normal text-muted-foreground">{who}</small>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-[22px] text-base">
-              <a className="text-link" href="#demo-3d">
-                {t.stDemo} <ArrowUpIcon aria-hidden className="inline size-4 align-[-3px]" />
-              </a>
-            </p>
-          </article>
-
-          <article data-reveal aria-labelledby="gw-h" className={cn(tile, "dark col-span-12 bg-surface text-foreground min-[901px]:col-span-5")}>
-            <h3 id="gw-h" className={tileTitle}>
-              Gwar
-            </h3>
-            <p className="mt-1.5 text-[17px] text-muted-foreground">{t.gwSub}</p>
-            <GwarMap />
-            <blockquote className="mt-[18px] text-lg leading-[1.45]">
-              <p>{t.gwQuote}</p>
-            </blockquote>
-            <p className="mt-4 text-sm text-muted-foreground">{t.gwNote}</p>
-            <p className="mt-[22px] text-base">
-              <a className="text-link" href={LINKS.gwar}>
-                {t.code} <ArrowRightIcon aria-hidden className="arr inline size-4 align-[-3px]" />
-              </a>
-            </p>
-          </article>
-
           <article
             data-reveal
             aria-labelledby="mc-h"
@@ -295,6 +253,26 @@ export function Projects() {
               </p>
             </div>
             <McpmTerminal />
+          </article>
+
+          <article
+            data-reveal
+            aria-labelledby="gw-h"
+            className={cn(tile, "dark col-span-12 grid items-center gap-x-14 gap-y-7 bg-surface text-foreground min-[701px]:grid-cols-[1fr_minmax(0,320px)]")}
+          >
+            <div>
+              <h3 id="gw-h" className={tileTitle}>
+                Gwar
+              </h3>
+              <p className="mt-1.5 text-[17px] text-muted-foreground">{t.gwSub}</p>
+              <p className="mt-4 max-w-[48ch] text-[17px]">{t.gwNote}</p>
+              <p className="mt-[22px] text-base">
+                <a className="text-link" href={LINKS.gwar}>
+                  {t.code} <ArrowRightIcon aria-hidden className="arr inline size-4 align-[-3px]" />
+                </a>
+              </p>
+            </div>
+            <GwarMap />
           </article>
         </div>
       </div>

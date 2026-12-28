@@ -11,7 +11,7 @@ import { HOME, useCopy, type Lang } from "@/lib/i18n"
 const COPY = {
   pl: {
     nav: [
-      ["#demo-3d", "Demo 3D"],
+      ["#studio-3d", "STUDIO 3D"],
       ["#dane", "Dane"],
       ["#projekty", "Projekty"],
       ["#o-mnie", "O mnie"],
@@ -25,7 +25,7 @@ const COPY = {
   },
   en: {
     nav: [
-      ["#demo-3d", "3D demo"],
+      ["#studio-3d", "STUDIO 3D"],
       ["#dane", "Data"],
       ["#projekty", "Projects"],
       ["#o-mnie", "About"],
